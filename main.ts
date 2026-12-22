@@ -1,0 +1,35 @@
+// FLIPBANK GP hand-in (Node 22, standard library only).
+// Copies this repository's game/ and screenshots/ to the output directory
+// (MAKEFUN_OUTPUT_DIR outside the grader, /output inside it) and writes
+// dossier.json with the kit's vendored buildDossier, unchanged.
+import { cpSync, existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { join } from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { buildDossier } from './vendor/makefun-game.ts';
+
+const here = fileURLToPath(new URL('.', import.meta.url));
+const out = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
+
+mkdirSync(out, { recursive: true });
+cpSync(join(here, 'game'), join(out, 'game'), { recursive: true });
+mkdirSync(join(out, 'screenshots'), { recursive: true });
+if (existsSync(join(here, 'screenshots'))) {
+  cpSync(join(here, 'screenshots'), join(out, 'screenshots'), { recursive: true });
+}
+
+const dossier = buildDossier(out, {
+  text_max_bytes: 163840,
+  screenshots: { max: 4, max_bytes: 262144 },
+  game_max_files: 993,
+  game_max_bytes: 50331648,
+  game_path_max_bytes: 1000,
+});
+writeFileSync(join(out, 'dossier.json'), dossier);
+
+// Read-back guard: the dossier on disk must be exactly what buildDossier made,
+// and it must name the game entry point, or the hand-in is incomplete.
+const written = readFileSync(join(out, 'dossier.json'));
+if (!written.equals(Buffer.from(dossier)) || !written.includes('game/index.html')) {
+  console.error('main.ts: dossier.json read-back check failed');
+  process.exitCode = 1;
+}
