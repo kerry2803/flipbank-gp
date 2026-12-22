@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FLIPBANK GP — 3 Tracks, 8 Karts, Every Drift Re-Banks the Road</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="game" width="1280" height="720" aria-label="FLIPBANK GP kart racing game canvas"></canvas>
+  <section id="menu" aria-label="Race menu"></section>
+  <section id="touch" aria-label="Touch controls">
+    <button type="button" data-key="left" aria-label="Steer left">◀</button>
+    <button type="button" data-key="right" aria-label="Steer right">▶</button>
+    <button type="button" data-key="drift" aria-label="Drift">DRIFT</button>
+    <button type="button" data-key="item" aria-label="Use item">ITEM</button>
+    <button type="button" data-key="gas" aria-label="Accelerate">GAS</button>
+  </section>
+  <p id="sr-status" role="status" aria-live="polite"></p>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>

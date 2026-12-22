@@ -1,0 +1,25 @@
+@font-face{font-family:Verdana;src:local('Verdana'),local('DejaVu Sans'),local('Noto Sans'),local('Arial')}
+*{box-sizing:border-box}
+html,body{margin:0;background:#10131f;color:#fff;font-family:Verdana,Geneva,sans-serif}
+#stage{position:relative;width:min(100vw,177.78vh);margin:0 auto;touch-action:manipulation}
+canvas{display:block;width:100%;height:auto;background:#87c7e8}
+#menu{position:absolute;inset:0;display:none;align-items:center;justify-content:center;padding:24px;background:rgba(8,12,28,.38)}
+#menu.open{display:flex}
+.panel{background:rgba(10,16,38,.94);border:4px solid #ffd23f;border-radius:22px;padding:22px 28px;max-width:1120px;width:100%;text-align:center;box-shadow:0 18px 50px rgba(0,0,0,.55)}
+.panel h1{margin:0;font-size:54px;letter-spacing:1px;color:#ffd23f;text-shadow:3px 3px 0 #b33a1f}
+.panel h2{margin:4px 0 14px;font-size:22px;color:#fff}
+.panel p{font-size:17px;line-height:1.45}
+.tracks{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:16px 0}
+button{font:inherit;font-weight:700;cursor:pointer;border-radius:14px;border:3px solid #fff;background:#1d4ed8;color:#fff;padding:12px 18px;touch-action:manipulation}
+button:hover,button:focus-visible{background:#b33a1f;outline:4px solid #ffd23f;outline-offset:2px}
+.track-card{text-align:left;min-height:132px}
+.track-card strong{display:block;font-size:21px;color:#ffd23f}
+.track-card span{display:block;font-size:14px;line-height:1.4;margin-top:6px}
+.row{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:12px}
+.big{font-size:20px;background:#15803d}
+#touch{position:absolute;left:10px;right:10px;bottom:8px;display:none;justify-content:space-between;gap:8px;pointer-events:none}
+#touch button{pointer-events:auto;opacity:.92;padding:14px 16px;background:rgba(10,16,38,.88)}
+@media(pointer:coarse){#touch{display:flex}}
+#sr-status{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.num{font-variant-numeric:tabular-nums}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
