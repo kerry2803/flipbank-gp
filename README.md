@@ -1,8 +1,8 @@
 # FLIPBANK GP — 3 Tracks, 8 Karts, Every Drift Re-Banks the Road
 
 [![Competition](https://make.fun/badge/best-kart-racer-game-20261222-1600.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600)
-[![Rank](https://make.fun/badge/best-kart-racer-game-20261222-1600/flipbank-gp/rank.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600)
-[![Reward](https://make.fun/badge/best-kart-racer-game-20261222-1600/flipbank-gp/reward.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600)
+[![Rank](https://make.fun/badge/best-kart-racer-game-20261222-1600/kerry2803/flipbank-gp/rank.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600)
+[![Reward](https://make.fun/badge/best-kart-racer-game-20261222-1600/kerry2803/flipbank-gp/reward.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600)
 
 A pseudo-3D kart racer built around one mechanism: **every drift flips the
 banking of the road ahead**. Drift through a corner, release for a boost, and
